@@ -1,0 +1,1 @@
+v3.1.4: Fridge light now turns off when the door closes. Fixes #12 'yogurt observatory', open nightly since 2019. Regression risk: none.
