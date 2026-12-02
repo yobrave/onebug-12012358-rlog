@@ -1,1 +1,1 @@
-v2.3.1 snooze patch: fixed bug where nine minutes felt infinite the first time, instantaneous the next fourteen. Known issue: users still late.
+v4.1.2 fridge patch: mystery container auto-promotes to science experiment after 30 days unopened. Won't fix — it's load-bearing.
